@@ -1,0 +1,530 @@
+
+<!-- La Clase fs-7 es creada por mi en css, se que esto no funciona en bootstrap ya que llega a fs-6 -->
+
+
+<!DOCTYPE html>
+<html lang="es">   
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style.css">
+    <title>The Queen Fans Page</title>
+</head>
+
+<body>
+    <header class="container-fluid">
+        
+        <img class="img-fluid m-0 w-100" src="./Imagenes/banner.png" alt="Banner del sitio Queen Fans">
+        
+        <nav class="row fs-5 bg-dark text-white list-unstyled fw-bold text-center">
+            <li class="col-lg-3 col-md-6 col-sm-12"><a href="#historia" class="nav-link">HISTORIA</a></li>
+            <li class="col-lg-3 col-md-6 col-sm-12"><a href="#labanda" class="nav-link">LA BANDA</a></li>
+            <li class="col-lg-3 col-md-6 col-sm-12"><a href="#discografia" class="nav-link">DISCOGRAFIA</a></li>
+            <li class="col-lg-3 col-md-6 col-sm-12"><a href="#comentarios" class="nav-link">COMENTARIOS</a></li>
+        </nav>    
+    
+    </header>
+
+    <main>
+        
+        <img class="img-fluid m-0 w-100" src="./Imagenes/queen_bio1.jpg" alt="Imagen de los integrantes del grupo"> 
+    
+        <section>
+            <h2 id="historia" class="titulo mx-auto text-center">HISTORIA</h2>
+            <p>Queen es una de las bandas más influyentes y emblemáticas de la historia del rock. Se formó en Londres en 1970 cuando el guitarrista Brian May y el baterista Roger Taylor se unieron al cantante Freddie Mercury, quien aportó una presencia escénica única y una visión musical que transformaría al grupo. Poco después se sumó el bajista John Deacon, completando la formación clásica.
+            Durante la década de 1970, Queen desarrolló un estilo caracterizado por la mezcla de rock, ópera, pop y elementos teatrales. En 1975 lanzaron “A Night at the Opera”, que incluyó “Bohemian Rhapsody”, una canción revolucionaria que los convirtió en un fenómeno mundial. Su habilidad para combinar arreglos complejos con melodías accesibles les dio un sonido inconfundible.
+            En los años 80 continuaron innovando con éxitos como “Another One Bites the Dust”, “Under Pressure” y “Radio Ga Ga”. Su actuación en Live Aid (1985) es considerada una de las mejores presentaciones en vivo de todos los tiempos.
+            La muerte de Freddie Mercury en 1991 marcó un antes y un después, pero su legado sigue vivo. Queen continúa girando con Adam Lambert como vocalista, llevando la música y el espíritu del grupo a nuevas generaciones.</p>
+        </section>
+
+        <section class="container-fluid row p-0 m-0">
+            
+            <div class="row">
+                <h2 id="labanda" class="titulo col-12 mx-auto text-center">INTEGRANTES DE LA BANDA</h2>
+            </div>
+
+            <div id="carousel-artistas" class="carousel slide w-50 mx-auto">
+        
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carousel-artistas" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carousel-artistas" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carousel-artistas" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#carousel-artistas" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                </div>
+
+                
+                <div class="carousel-inner">
+
+                    
+                    <div class="foto carousel-item active">
+                        <img src="./Imagenes/freddie.jpg" class="d-block w-100" alt="Foto de Freddie Mercury">
+                        <div class="carousel-caption d-none d-md-block">
+                            <div class="nombre">
+                                <h3 class="fw-bold fs-1 text-dark">Freddie Mercury</h3>
+                                <p class="fw-bold fs-6 fst-italic text-muted mb-0">Nombre Verdadero: Farrokh Bulsara</p>
+                                <p class="fw-bold fs-6 fst-italic text-muted mb-0">Fecha de Nacimiento: Sept 5, 1946 - Nov 24, 1991</p>
+                                <p class="fw-bold fs-6 fst-italic text-muted mb-0">Lugar de Nacimiento: Zanzíbar, Tanzania</p>
+                                <p class="fw-bold fs-6 fst-italic text-muted mb-0">Instrumentos: Voz, piano, guitarra, teclados</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="foto carousel-item">
+                        <img src="./Imagenes/brian.jpg" class="d-block w-100" alt="Foto de Brian May">
+                        <div class="carousel-caption d-none d-md-block">
+                            <div class="nombre">
+                                <h3 class="fw-bold fs-1 text-dark">Brian May</h3>
+                                <p class="fw-bold fs-6 fst-italic text-muted mb-0">Fecha de Nacimiento: Julio 19, 1947</p>
+                                <p class="fw-bold fs-6 fst-italic text-muted mb-0">Lugar de Nacimiento: Twickenham, Inglaterra</p>
+                                <p class="fw-bold fs-6 fst-italic text-muted mb-0">Instrumentos: Voz, piano, guitarra, teclados</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="foto carousel-item">
+                        <img src="./Imagenes/roger.jpg" class="d-block w-100" alt="Foto de Roger Taylor">
+                        <div class="carousel-caption d-none d-md-block">
+                            <div class="nombre">
+                                <h3 class="fw-bold fs-1 text-dark">Roger Taylor</h3>
+                                <p class="fw-bold fs-6 fst-italic text-muted mb-0">Fecha de Nacimiento: Julio 26, 1949</p>
+                                <p class="fw-bold fs-6 fst-italic text-muted mb-0">Lugar de Nacimiento: King's Lynn, Norfolk, Inglaterra</p>
+                                <p class="fw-bold fs-6 fst-italic text-muted mb-0">Instrumentos: Batería, percusiones, teclados, voz</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="foto carousel-item">
+                        <img src="./Imagenes/john.jpg" class="d-block w-100" alt="Foto de John Deacon">
+                        <div class="carousel-caption d-none d-md-block">
+                            <div class="nombre">
+                                <h3 class="fw-bold fs-1 text-dark">John Deacon</h3>
+                                <p class="fw-bold fs-6 fst-italic text-muted mb-0">Fecha de Nacimiento: Agosto 19, 1951</p>
+                                <p class="fw-bold fs-6 fst-italic text-muted mb-0">Lugar de Nacimiento: Leicester, Inglaterra</p>
+                                <p class="fw-bold fs-6 fst-italic text-muted mb-0">Instrumentos: Bajo eléctrico, contrabajo, teclados</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                
+                <button class="carousel-control-prev" type="button" data-bs-target="#carousel-artistas" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#carousel-artistas" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="container-fluid row p-0 m-0">
+            
+            <div>
+                <h2 id="discografia" class="titulo mx-auto text-center">DISCOGRAFIA</h2>
+            </div>
+            
+            <div class="col-sm-6 col-md-4 col-lg-2 p-0 portada">
+                <img class="img-fluid border border-2 border-white" src="./Imagenes/1973_QUEEN_1.jpg" alt="Portada del Disco QUEEN 1">
+                <div class="album text-dark fw-bold">
+                    <h3 class="fs-6 fst-italic p-1">1973- QUEEN I</h3>
+                    <p class="fs-7 fst-italic mb-0">1. Keep Yourself Alive</p>
+                    <p class="fs-7 fst-italic mb-0">2. Doing All Right</p>
+                    <p class="fs-7 fst-italic mb-0">3. Great King Rat</p>
+                    <p class="fs-7 fst-italic mb-0">4. My Fairy King</p>
+                    <p class="fs-7 fst-italic mb-0">5. Liar</p>
+                    <p class="fs-7 fst-italic mb-0">6. The Night Comes Down</p>
+                    <p class="fs-7 fst-italic mb-0">7. Modern Times Rock ’n’ Roll</p>
+                    <p class="fs-7 fst-italic mb-0">8. Son and Daughter</p>
+                    <p class="fs-7 fst-italic mb-0">9. Jesus</p>
+                    <p class="fs-7 fst-italic mb-0">10. Seven Seas of Rhye (Instrumental)</p>
+                </div>
+            </div>
+            
+            <div class="col-sm-6 col-md-4 col-lg-2 p-0 portada">
+                <img class="img-fluid border border-2 border-white" src="./Imagenes/1974_QUEEN_2.jpg" alt="Portada del Disco QUEEN 2">
+                <div class="album text-dark fw-bold">
+                    <h3 class="fs-6 fst-italic p-1">1974- QUEEN II</h3>
+                    <p class="fs-7 fst-italic mb-0">1. Procession</p>
+                    <p class="fs-7 fst-italic mb-0">2. Father to Son</p>
+                    <p class="fs-7 fst-italic mb-0">3. White Queen (As It Began)</p>
+                    <p class="fs-7 fst-italic mb-0">4. Some Day One Day</p>
+                    <p class="fs-7 fst-italic mb-0">5. The Loser in the End</p>
+                    <p class="fs-7 fst-italic mb-0">6. Ogre Battle</p>
+                    <p class="fs-7 fst-italic mb-0">7. The Fairy Feller's Master-Stroke</p>
+                    <p class="fs-7 fst-italic mb-0">8. Nevermore</p>
+                    <p class="fs-7 fst-italic mb-0">9. The March of the Black Queen</p>
+                    <p class="fs-7 fst-italic mb-0">10. Funny How Love Is</p>
+                    <p class="fs-7 fst-italic mb-0">11. Seven Seas of Rhye</p>
+                </div>
+            </div>
+            
+            <div class="col-sm-6 col-md-4 col-lg-2 p-0 portada">
+                <img class="img-fluid border border-2 border-white" src="./Imagenes/1974_SHEER_HEART_ATTACK.jpg" alt="Portada del Disco SHEER HEART ATTACK">
+                <div class="album text-dark fw-bold">
+                    <h3 class="fs-6 fst-italic p-1">1974- SHEER HEART ATTACK</h3>
+                    <p class="fs-7 fst-italic mb-0">1. Brighton Rock</p>
+                    <p class="fs-7 fst-italic mb-0">2. Killer Queen</p>
+                    <p class="fs-7 fst-italic mb-0">3. Tenement Funster</p>
+                    <p class="fs-7 fst-italic mb-0">4. Flick of the Wrist</p>
+                    <p class="fs-7 fst-italic mb-0">5. Lily of the Valley</p>
+                    <p class="fs-7 fst-italic mb-0">6. Now I'm Here</p>
+                    <p class="fs-7 fst-italic mb-0">7. In the Lap of the Gods</p>
+                    <p class="fs-7 fst-italic mb-0">8. Stone Cold Crazy</p>
+                    <p class="fs-7 fst-italic mb-0">9. Dear Friends</p>
+                    <p class="fs-7 fst-italic mb-0">10. Misfire</p>
+                    <p class="fs-7 fst-italic mb-0">11. Bring Back That Leroy Brown</p>
+                    <p class="fs-7 fst-italic mb-0">12. She Makes Me (Stormtrooper in Stilettos)</p>
+                    <p class="fs-7 fst-italic mb-0">13. In the Lap of the Gods... Revisited</p>
+                </div>
+            </div>
+            
+            <div class="col-sm-6 col-md-4 col-lg-2 p-0 portada">
+                <img class="img-fluid border border-2 border-white" src="./Imagenes/1975_A_NIGHT_AT_THE_OPERA.jpg" alt="Portada del Disco A NIGHT AT THE OPERA">
+                <div class="album text-dark fw-bold">
+                    <h3 class="fs-6 fst-italic p-1">1975- A NIGHT AT THE OPERA</h3>
+                    <p class="fs-7 fst-italic mb-0">1. Death on Two Legs (Dedicated to...)</p>
+                    <p class="fs-7 fst-italic mb-0">2. Lazing on a Sunday Afternoon</p>
+                    <p class="fs-7 fst-italic mb-0">3. I'm in Love with My Car</p>
+                    <p class="fs-7 fst-italic mb-0">4. You're My Best Friend</p>
+                    <p class="fs-7 fst-italic mb-0">5. '39</p>
+                    <p class="fs-7 fst-italic mb-0">6. Sweet Lady</p>
+                    <p class="fs-7 fst-italic mb-0">7. Seaside Rendezvous</p>
+                    <p class="fs-7 fst-italic mb-0">8. The Prophet's Song</p>
+                    <p class="fs-7 fst-italic mb-0">9. Love of My Life</p>
+                    <p class="fs-7 fst-italic mb-0">10. Good Company</p>
+                    <p class="fs-7 fst-italic mb-0">11. Bohemian Rhapsody</p>
+                    <p class="fs-7 fst-italic mb-0">12. God Save the Queen</p>
+                </div>
+            </div>
+            
+            <div class="col-sm-6 col-md-4 col-lg-2 p-0 portada">
+                <img class="img-fluid border border-2 border-white" src="./Imagenes/1976_A_DAY_AT_THE_RACES.jpg" alt="Portada del Disco A DAY AT THE RACES">
+                <div class="album text-dark fw-bold">
+                    <h3 class="fs-6 fst-italic p-1">1976- A DAY AT THE RACES</h3>
+                    <p class="fs-7 fst-italic mb-0">1. Tie Your Mother Down</p>
+                    <p class="fs-7 fst-italic mb-0">2. You Take My Breath Away</p>
+                    <p class="fs-7 fst-italic mb-0">3. Long Away</p>
+                    <p class="fs-7 fst-italic mb-0">4. The Millionaire Waltz</p>
+                    <p class="fs-7 fst-italic mb-0">5. You and I</p>
+                    <p class="fs-7 fst-italic mb-0">6. Somebody to Love</p>
+                    <p class="fs-7 fst-italic mb-0">7. White Man</p>
+                    <p class="fs-7 fst-italic mb-0">8. Good Old-Fashioned Lover Boy</p>
+                    <p class="fs-7 fst-italic mb-0">9. Drowse</p>
+                    <p class="fs-7 fst-italic mb-0">10. Teo Torriatte (Let Us Cling Together)</p>
+                </div>
+            </div>
+            
+            <div class="col-sm-6 col-md-4 col-lg-2 p-0 portada">
+                <img class="img-fluid border border-2 border-white" src="./Imagenes/1977_NEWS_OF_THE_WORLD.jpg" alt="Portada del Disco NEWS OF THE WORLD">
+                <div class="album text-dark fw-bold">
+                    <h3 class="fs-6 fst-italic p-1">1977- NEWS OF THE WORLD</h3>
+                    <p class="fs-7 fst-italic mb-0">1. We Will Rock You</p>
+                    <p class="fs-7 fst-italic mb-0">2. We Are the Champions</p>
+                    <p class="fs-7 fst-italic mb-0">3. Sheer Heart Attack</p>
+                    <p class="fs-7 fst-italic mb-0">4. All Dead, All Dead</p>
+                    <p class="fs-7 fst-italic mb-0">5. Spread Your Wings</p>
+                    <p class="fs-7 fst-italic mb-0">6. Fight from the Inside</p>
+                    <p class="fs-7 fst-italic mb-0">7. Get Down, Make Love</p>
+                    <p class="fs-7 fst-italic mb-0">8. Sleeping on the Sidewalk</p>
+                    <p class="fs-7 fst-italic mb-0">9. Who Needs You</p>
+                    <p class="fs-7 fst-italic mb-0">10. It's Late</p>
+                    <p class="fs-7 fst-italic mb-0">11. My Melancholy Blues</p>
+                </div>
+            </div>
+            
+            <div class="col-sm-6 col-md-4 col-lg-2 p-0 portada">
+                <img class="img-fluid border border-2 border-white" src="./Imagenes/1978_JAZZ.jpg" alt="Portada del Disco JAZZ">
+                <div class="album text-dark fw-bold">
+                    <h3 class="fs-6 fst-italic p-1">1978- JAZZ</h3>
+                    <p class="fs-7 fst-italic mb-0">1. Mustapha</p>
+                    <p class="fs-7 fst-italic mb-0">2. Fat Bottomed Girls</p>
+                    <p class="fs-7 fst-italic mb-0">3. Jealousy</p>
+                    <p class="fs-7 fst-italic mb-0">4. Bicycle Race</p>
+                    <p class="fs-7 fst-italic mb-0">5. If You Can't Beat Them</p>
+                    <p class="fs-7 fst-italic mb-0">6. Let Me Entertain You</p>
+                    <p class="fs-7 fst-italic mb-0">7. Dead on Time</p>
+                    <p class="fs-7 fst-italic mb-0">8. In Only Seven Days</p>
+                    <p class="fs-7 fst-italic mb-0">9. Dreamer's Ball</p>
+                    <p class="fs-7 fst-italic mb-0">10. Fun It</p>
+                    <p class="fs-7 fst-italic mb-0">11. Leaving Home Ain't Easy</p>
+                    <p class="fs-7 fst-italic mb-0">12. Don't Stop Me Now</p>
+                    <p class="fs-7 fst-italic mb-0">13. More of That Jazz</p>
+                </div>
+            </div>
+            
+            <div class="col-sm-6 col-md-4 col-lg-2 p-0 portada">
+                <img class="img-fluid border border-2 border-white" src="./Imagenes/1980_FLASH_GORDON.jpg" alt="Portada del Disco FLASH GORDON">
+                <div class="album text-dark fw-bold">
+                    <h3 class="fs-6 fst-italic p-1">1980- FLASH GORDON</h3>
+                    <p class="fs-7 fst-italic mb-0">1. Flash's Theme</p>
+                    <p class="fs-7 fst-italic mb-0">2. In the Space Capsule (The Love Theme)</p>
+                    <p class="fs-7 fst-italic mb-0">3. Ming's Theme (In the Court of Ming the Merciless)</p>
+                    <p class="fs-7 fst-italic mb-0">4. The Ring (Hypnotic Seduction of Dale)</p>
+                    <p class="fs-7 fst-italic mb-0">5. Football Fight</p>
+                    <p class="fs-7 fst-italic mb-0">6. In the Death Cell (Love Theme Reprise)</p>
+                    <p class="fs-7 fst-italic mb-0">7. Execution of Flash</p>
+                    <p class="fs-7 fst-italic mb-0">8. The Kiss (Aura Resurrects Flash)</p>
+                    <p class="fs-7 fst-italic mb-0">9. Arboria (Planet of the Tree Men)</p>
+                    <p class="fs-7 fst-italic mb-0">10. Escape from the Swamp</p>
+                    <p class="fs-7 fst-italic mb-0">...</p>
+                </div>
+            </div>
+            
+            <div class="col-sm-6 col-md-4 col-lg-2 p-0 portada">
+                <img class="img-fluid border border-2 border-white" src="./Imagenes/1980_THE_GAME.jpg" alt="Portada del Disco THE GAME">
+                <div class="album text-dark fw-bold">
+                    <h3 class="fs-6 fst-italic p-1">1980- THE GAME</h3>
+                    <p class="fs-7 fst-italic mb-0">1. Play the Game</p>
+                    <p class="fs-7 fst-italic mb-0">2. Dragon Attack</p>
+                    <p class="fs-7 fst-italic mb-0">3. Another One Bites the Dust</p>
+                    <p class="fs-7 fst-italic mb-0">4. Need Your Loving Tonight</p>
+                    <p class="fs-7 fst-italic mb-0">5. Crazy Little Thing Called Love</p>
+                    <p class="fs-7 fst-italic mb-0">6. Rock It (Prime Jive)</p>
+                    <p class="fs-7 fst-italic mb-0">7. Don't Try Suicide</p>
+                    <p class="fs-7 fst-italic mb-0">8. Sail Away Sweet Sister</p>
+                    <p class="fs-7 fst-italic mb-0">9. Coming Soon</p>
+                    <p class="fs-7 fst-italic mb-0">10. Save Me</p>
+                </div>
+            </div>
+            
+            <div class="col-sm-6 col-md-4 col-lg-2 p-0 portada">
+                <img class="img-fluid border border-2 border-white" src="./Imagenes/1981_GREATEST_HITS.jpg" alt="Portada del Disco GREATEST HITS">
+                <div class="album text-dark fw-bold">
+                    <h3 class="fs-6 fst-italic p-1">1981- GREATEST HITS</h3>
+                    <p class="fs-7 fst-italic mb-0">1. Bohemian Rhapsody</p>
+                    <p class="fs-7 fst-italic mb-0">2. Another One Bites the Dust</p>
+                    <p class="fs-7 fst-italic mb-0">3. Killer Queen</p>
+                    <p class="fs-7 fst-italic mb-0">4. Fat Bottomed Girls</p>
+                    <p class="fs-7 fst-italic mb-0">5. Bicycle Race</p>
+                    <p class="fs-7 fst-italic mb-0">6. You're My Best Friend</p>
+                    <p class="fs-7 fst-italic mb-0">7. Don't Stop Me Now</p>
+                    <p class="fs-7 fst-italic mb-0">8. Save Me</p>
+                    <p class="fs-7 fst-italic mb-0">9. Crazy Little Thing Called Love</p>
+                    <p class="fs-7 fst-italic mb-0">10. Somebody to Love</p>
+                    <p class="fs-7 fst-italic mb-0">11. Now I'm Here</p>
+                    <p class="fs-7 fst-italic mb-0">12. Good Old-Fashioned Lover Boy</p>
+                    <p class="fs-7 fst-italic mb-0">13. Play the Game</p>
+                    <p class="fs-7 fst-italic mb-0">14. Flash</p>
+                    <p class="fs-7 fst-italic mb-0">15. Seven Seas of Rhye</p>
+                </div>
+            </div>
+            
+            <div class="col-sm-6 col-md-4 col-lg-2 p-0 portada">
+                <img class="img-fluid border border-2 border-white" src="./Imagenes/1982_HOT_SPACE.jpg" alt="Portada del Disco HOT SPACE">
+                <div class="album text-dark fw-bold">
+                    <h3 class="fs-6 fst-italic p-1">1982- HOT SPACE</h3>
+                    <p class="fs-7 fst-italic mb-0">1. Staying Power</p>
+                    <p class="fs-7 fst-italic mb-0">2. Dancer</p>
+                    <p class="fs-7 fst-italic mb-0">3. Back Chat</p>
+                    <p class="fs-7 fst-italic mb-0">4. Body Language</p>
+                    <p class="fs-7 fst-italic mb-0">5. Action This Day</p>
+                    <p class="fs-7 fst-italic mb-0">6. Put Out the Fire</p>
+                    <p class="fs-7 fst-italic mb-0">7. Life Is Real (Song for Lennon)</p>
+                    <p class="fs-7 fst-italic mb-0">8. Calling All Girls</p>
+                    <p class="fs-7 fst-italic mb-0">9. Las Palabras de Amor (The Words of Love)</p>
+                    <p class="fs-7 fst-italic mb-0">10. Cool Cat</p>
+                    <p class="fs-7 fst-italic mb-0">11. Under Pressure</p> 
+                </div>
+            </div>
+            
+            <div class="col-sm-6 col-md-4 col-lg-2 p-0 portada">
+                <img class="img-fluid border border-2 border-white" src="./Imagenes/1984_THE_WORKS.jpg" alt="Portada del Disco THE WORKS">
+                <div class="album text-dark fw-bold">
+                    <h3 class="fs-6 fst-italic p-1">1984- THE WORKS</h3>
+                    <p class="fs-7 fst-italic mb-0">1. Radio Ga Ga</p>
+                    <p class="fs-7 fst-italic mb-0">2. Tear It Up</p>
+                    <p class="fs-7 fst-italic mb-0">3. It's a Hard Life</p>
+                    <p class="fs-7 fst-italic mb-0">4. Man on the Prowl</p>
+                    <p class="fs-7 fst-italic mb-0">5. Machines (or 'Back to Humans')</p>
+                    <p class="fs-7 fst-italic mb-0">6. I Want to Break Free</p>
+                    <p class="fs-7 fst-italic mb-0">7. Keep Passing the Open Windows</p>
+                    <p class="fs-7 fst-italic mb-0">8. Hammer to Fall</p>
+                    <p class="fs-7 fst-italic mb-0">9. Is This the World We Created...?</p>
+                </div>
+            </div>
+            
+            <div class="col-sm-6 col-md-4 col-lg-2 p-0 portada">
+                <img class="img-fluid border border-2 border-white" src="./Imagenes/1986_A_KIND_OF_MAGIC.jpg" alt="Portada del Disco A KIND OF MAGIC">
+                <div class="album text-dark fw-bold">
+                    <h3 class="fs-6 fst-italic p-1">1986- A KIND OF MAGIC</h3>
+                    <p class="fs-7 fst-italic mb-0">1. One Vision</p>
+                    <p class="fs-7 fst-italic mb-0">2. A Kind of Magic</p>
+                    <p class="fs-7 fst-italic mb-0">3. One Year of Love</p>
+                    <p class="fs-7 fst-italic mb-0">4. Pain Is So Close to Pleasure</p>
+                    <p class="fs-7 fst-italic mb-0">5. Friends Will Be Friends</p>
+                    <p class="fs-7 fst-italic mb-0">6. Who Wants to Live Forever</p>
+                    <p class="fs-7 fst-italic mb-0">7. Gimme the Prize (Kurgan's Theme)</p>
+                    <p class="fs-7 fst-italic mb-0">8. Don't Lose Your Head</p>
+                    <p class="fs-7 fst-italic mb-0">9. Princes of the Universe</p>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-md-4 col-lg-2 p-0 portada">
+                <img class="img-fluid border border-2 border-white" src="./Imagenes/1989_THE_MIRACLE.jpg" alt="Portada del Disco THE MIRACLE">
+                <div class="album text-dark fw-bold">
+                    <h3 class="fs-6 fst-italic p-1">1989- THE MIRACLE</h3>
+                    <p class="fs-7 fst-italic mb-0">1. Party</p>
+                    <p class="fs-7 fst-italic mb-0">2. Khashoggi's Ship</p>
+                    <p class="fs-7 fst-italic mb-0">3. The Miracle</p>
+                    <p class="fs-7 fst-italic mb-0">4. I Want It All</p>
+                    <p class="fs-7 fst-italic mb-0">5. The Invisible Man</p>
+                    <p class="fs-7 fst-italic mb-0">6. Breakthru</p>
+                    <p class="fs-7 fst-italic mb-0">7. Rain Must Fall</p>
+                    <p class="fs-7 fst-italic mb-0">8. Scandal</p>
+                    <p class="fs-7 fst-italic mb-0">9. My Baby Does Me</p>
+                    <p class="fs-7 fst-italic mb-0">10. Was It All Worth It</p>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-md-4 col-lg-2 p-0 portada">
+                <img class="img-fluid border border-2 border-white" src="./Imagenes/1991_GREATEST_HITS_2.jpg" alt="Portada del Disco GREATEST HITS 2">
+                <div class="album text-dark fw-bold">
+                    <h3 class="fs-6 fst-italic p-1">1991- GREATEST HITS II</h3>
+                    <p class="fs-7 fst-italic mb-0">1. A Kind of Magic</p>
+                    <p class="fs-7 fst-italic mb-0">2. Under Pressure</p>
+                    <p class="fs-7 fst-italic mb-0">3. Radio Ga Ga</p>
+                    <p class="fs-7 fst-italic mb-0">4. I Want It All</p>
+                    <p class="fs-7 fst-italic mb-0">5. I Want to Break Free</p>
+                    <p class="fs-7 fst-italic mb-0">6. Innuendo</p>
+                    <p class="fs-7 fst-italic mb-0">7. It's a Hard Life</p>
+                    <p class="fs-7 fst-italic mb-0">8. Breakthru</p>
+                    <p class="fs-7 fst-italic mb-0">9. Who Wants to Live Forever</p>
+                    <p class="fs-7 fst-italic mb-0">10. Headlong</p>
+                    <p class="fs-7 fst-italic mb-0">11. The Miracle</p>
+                    <p class="fs-7 fst-italic mb-0">12. I'm Going Slightly Mad</p>
+                    <p class="fs-7 fst-italic mb-0">13. The Invisible Man</p>
+                    <p class="fs-7 fst-italic mb-0">14. Hammer to Fall</p>
+                    <p class="fs-7 fst-italic mb-0">15. Friends Will Be Friends</p>
+                    <p class="fs-7 fst-italic mb-0">16. The Show Must Go On</p>
+                    <p class="fs-7 fst-italic mb-0">17. One Vision</p>    
+                </div>
+            </div>
+            
+            <div class="col-sm-6 col-md-4 col-lg-2 p-0 portada">
+                <img class="img-fluid border border-2 border-white" src="./Imagenes/1991_INNUENDO.jpg" alt="Portada del Disco INNUENDO">
+                <div class="album text-dark fw-bold">
+                    <h3 class="fs-6 fst-italic p-1">1991- INNUENDO</h3>
+                    <p class="fs-7 fst-italic mb-0">1. Innuendo</p>
+                    <p class="fs-7 fst-italic mb-0">2. I'm Going Slightly Mad</p>
+                    <p class="fs-7 fst-italic mb-0">3. Headlong</p>
+                    <p class="fs-7 fst-italic mb-0">4. I Can't Live with You</p>
+                    <p class="fs-7 fst-italic mb-0">5. Don't Try So Hard</p>
+                    <p class="fs-7 fst-italic mb-0">6. Ride the Wild Wind</p>
+                    <p class="fs-7 fst-italic mb-0">7. All God's People</p>
+                    <p class="fs-7 fst-italic mb-0">8. These Are the Days of Our Lives</p>
+                    <p class="fs-7 fst-italic mb-0">9. Delilah</p>
+                    <p class="fs-7 fst-italic mb-0">10. The Hitman</p>
+                    <p class="fs-7 fst-italic mb-0">11. Bijou</p>
+                    <p class="fs-7 fst-italic mb-0">12. The Show Must Go On</p>
+                </div>
+            </div>
+            
+            <div class="col-sm-6 col-md-4 col-lg-2 p-0 portada">
+                <img class="img-fluid border border-2 border-white" src="./Imagenes/1995_MADE_IN_HEAVEN.jpg" alt="Portada del Disco MADE IN HEAVEN">
+                <div class="album text-dark fw-bold">
+                    <h3 class="fs-6 fst-italic p-1">1995 - MADE IN HEAVEN</h3>
+                    <p class="fs-7 fst-italic mb-0">1. It's a Beautiful Day</p>
+                    <p class="fs-7 fst-italic mb-0">2. Made in Heaven</p>
+                    <p class="fs-7 fst-italic mb-0">3. Let Me Live</p>
+                    <p class="fs-7 fst-italic mb-0">4. Mother Love</p>
+                    <p class="fs-7 fst-italic mb-0">5. My Life Has Been Saved</p>
+                    <p class="fs-7 fst-italic mb-0">6. I Was Born to Love You</p>
+                    <p class="fs-7 fst-italic mb-0">7. Heaven for Everyone</p>
+                    <p class="fs-7 fst-italic mb-0">8. Too Much Love Will Kill You</p>
+                    <p class="fs-7 fst-italic mb-0">9. You Don't Fool Me</p>
+                    <p class="fs-7 fst-italic mb-0">10. A Winter's Tale</p>
+                    <p class="fs-7 fst-italic mb-0">11. It's a Beautiful Day (Reprise)</p>
+                </div>
+            </div>
+            
+            <div class="col-sm-6 col-md-4 col-lg-2 p-0 portada">
+                <img class="img-fluid border border-2 border-white" src="./Imagenes/1999_GREATEST_HITS_3.jpg" alt="Portada del Disco GREATEST HITS 3">
+                <div class="album text-dark fw-bold">
+                    <h3 class="fs-6 fst-italic p-1">1999- GREATEST HITS III</h3>
+                    <p class="fs-7 fst-italic mb-0">1. The Show Must Go On (Queen + Elton John)</p>
+                    <p class="fs-7 fst-italic mb-0">2. Under Pressure (Rah Mix)</p>
+                    <p class="fs-7 fst-italic mb-0">3. Barcelona (Freddie Mercury & Montserrat Caballé)</p>
+                    <p class="fs-7 fst-italic mb-0">4. Too Much Love Will Kill You</p>
+                    <p class="fs-7 fst-italic mb-0">5. Somebody to Love (Queen + George Michael)</p>
+                    <p class="fs-7 fst-italic mb-0">6. You Don't Fool Me</p>
+                    <p class="fs-7 fst-italic mb-0">7. Heaven for Everyone</p>
+                    <p class="fs-7 fst-italic mb-0">8. Las Palabras de Amor</p>
+                    <p class="fs-7 fst-italic mb-0">9. Driven by You (Brian May)</p>
+                    <p class="fs-7 fst-italic mb-0">10. Living on My Own (Freddie Mercury – Radio Mix)</p>
+                    <p class="fs-7 fst-italic mb-0">11. Let Me Live</p>
+                    <p class="fs-7 fst-italic mb-0">12. The Great Pretender (Freddie Mercury)</p>
+                    <p class="fs-7 fst-italic mb-0">...</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            
+            <div class="container my-5">
+                
+                <h2 id="comentarios" class="titulo mx-auto text-center">COMENTARIOS</h2>
+                <h2 class="text-center fw-bold mb-4">Dejanos tu Comentario</h2>
+                
+                <form class="border p-4 rounded shadow-sm bg-light">
+                    
+                    <div class="mb-3">
+                        <label for="nombre" class="form-label fw-semibold">Nombre</label>
+                        <input type="text" class="form-control" id="nombre" placeholder="Nombre Completo">
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="edad" class="form-label fw-semibold">Edad</label>
+                        <input type="number" min="13" class="form-control" id="edad" placeholder="Tu Edad">
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Sexo</label>
+                        <select class="form-select">
+                            <option selected disabled>Elija una opción</option>
+                            <option value="masculino">Masculino</option>
+                            <option value="femenino">Femenino</option>
+                        </select>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="email" class="form-label fw-semibold">E-mail</label>
+                        <input type="email" class="form-control" id="email" placeholder="email@ejemplo.com">
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="comentario" class="form-label fw-semibold">Comentario</label>
+                        <textarea class="form-control" id="comentario" rows="4" placeholder="Escribí tu comentario aquí..."></textarea>
+                    </div>
+                    
+                    <div class="text-start">
+                        <button type="submit" class="btn btn-dark px-4">Enviar</button>
+                    </div>
+                
+                </form>
+
+            </div>
+        
+        </section>
+
+    </main>
+
+    <footer>
+    
+        <img class="footer" src="./Imagenes/54707.png" alt="Logo Queen">
+    
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+</body>
+
+</html>

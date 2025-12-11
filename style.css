@@ -1,0 +1,64 @@
+.titulo { 
+    display: block; 
+    width: 80%; 
+    margin: 100px 50px; 
+    border-radius: 50px; 
+    background-color: #000; 
+    color: #fff; 
+    font-size: clamp(1.5rem, 4vw, 2.5rem); 
+    font-weight: bold; 
+    border: 2px solid #c7a0ff; 
+    transition: 0.3s ease; 
+    box-shadow: 0 0 8px #c7a0ff, 0 0 15px rgba(199, 160, 255, 0.7), inset 0 0 8px rgba(199, 160, 255, 0.5); 
+} 
+
+p{ 
+    width: 90%; 
+    margin-left: 5%; 
+} 
+
+.foto { 
+    position: relative; 
+    overflow: hidden; 
+} 
+    
+.foto img { 
+    transition: 0.4s ease; 
+} 
+
+.foto:hover img { 
+    background-color: wheat;
+    opacity: 0.5; 
+} 
+
+
+
+.nombre { 
+    position: absolute; 
+    top: 10%;
+    left: 50%; 
+    transform: translate(-50%, -100%); 
+    opacity: 0; 
+    transition: 0.4s ease;  
+    pointer-events: none; 
+    width: 100%; 
+    text-shadow: 0 0 8px #c7a0ff, 0 0 15px rgba(199, 160, 255, 0.7), 0 0 8px rgba(199, 160, 255, 0.5);
+}
+
+.carousel-item .nombre p {
+    white-space: nowrap;
+}
+
+.foto:hover .nombre { 
+    opacity: 1; 
+} 
+
+/* class=fs-7 creada para achicar la letra un poco más que lo que me permite bootstrap */
+
+.fs-7{ 
+    font-size: 13px; 
+} 
+
+.footer { 
+    width: 100%; 
+}
